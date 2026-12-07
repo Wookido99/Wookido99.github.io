@@ -373,7 +373,6 @@ body.loaded .reveal {
 .hero-intro a { color: var(--mark); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .profile-links { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 16px; }
 .profile-links a { padding: 6px 0; font-weight: 500; }
-.entry-summary { margin: 0; font-size: .94rem; color: var(--muted); }
 .compact-list li { padding: 8px 0; border: 0; background: transparent; }
 .plain-list .me { color: var(--mark); }
 .plain-list .meta-links { white-space: normal; }
